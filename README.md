@@ -4,3 +4,5 @@
 (138 МБ)
 - [Lab 2: Зниження розмірності, кластеризація та класифікація текстових даних](Lab2/) - PCA, t-SNE, K-Means на датасеті з Lab 1; класифікація фішингових листів, датасет Phishing Email Detection: https://www.kaggle.com/datasets/subhajournal/phishingemails | Phishing_Email.csv
 (52 МБ)
+- [Lab 4: Трансформери, Hugging Face, Diffusers і DINOv2](Lab4/) - decoder-only трансформер з нуля для генерації тексту, корпус БрУК: https://github.com/brown-uk/corpus | data/good, pipeline Hugging Face для української (zero-shot, summarization, translation), донавчання DistilBERT з LoRA на датасеті Phishing Email Detection з Lab 2, Stable Diffusion text-to-image, DINOv2 на Oxford 102 Flowers: https://www.robots.ox.ac.uk/~vgg/data/flowers/102/
+(датасети завантажуються в ноутбуці)
